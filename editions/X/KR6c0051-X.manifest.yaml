@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6c0051/X/v1
+canonical_location: https://kanripo.org/bkk/KR6c0051/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛經采微科
+  identifiers:
+    krp: KR6c0051
+    cbeta: X24n0463
+    cbeta_old_id: X24n0463
+    authorityid: CA0001676
+    json_key: X0463
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X24/X24n0463.xml
+    old_id: X24n0463
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6c0051_000-X.yaml, hash: 'sha256:1b687d3646fb0c508d709f0356a869be9560843c63ba06d04c2f699db5a8d4fc'}
+  - {seq: 1, filename: KR6c0051_001-X.yaml, hash: 'sha256:7b4e562d2a2f5b9dfa94498d7cfa1b75e42a7ccbf6bb2c6db1a768c8c82a72eb'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6c0051_000-X.markers.yaml, hash: 'sha256:b0a61e66aff8b2ac4d4b0b8c12ad0700db66b39a1e63fdb06c2bf666e8b698eb'}
+  - {seq: 1, role: markers, filename: assets/KR6c0051_001-X.markers.yaml, hash: 'sha256:90386fa3dbc115ff6769afc73bcda62b203c1cbe91b73e0a89febb6975ce9ed7'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6c0051_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 1369
+  label: 金剛般若經采微科
+  type: juan
+  level: 1
+hash: sha256:8d7942a7d552485a3a41f5a6137697ee6c593ff92cae757e4f9910057929a0d0

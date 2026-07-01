@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6c0051/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛經采微科
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X24/X24n0463.xml
+    old_id: X24n0463
+hash: sha256:1b687d3646fb0c508d709f0356a869be9560843c63ba06d04c2f699db5a8d4fc
