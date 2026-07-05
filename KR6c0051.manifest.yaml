@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6c0051_000.yaml, hash: 'sha256:1b687d3646fb0c508d709f0356a869be9560843c63ba06d04c2f699db5a8d4fc'}
-  - {seq: 1, filename: KR6c0051_001.yaml, hash: 'sha256:a37e8d84e47345072c2eb65d63d41fe572e9c207f8c3c3d1fba9154f0351abbe'}
+  - {seq: 1, filename: KR6c0051_001.yaml, hash: 'sha256:7b4e562d2a2f5b9dfa94498d7cfa1b75e42a7ccbf6bb2c6db1a768c8c82a72eb'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6c0051_001.markers.yaml, hash: 'sha256:429f7df76a174fdaf2bff8378c811736c48cd8b0ecb2ff11d3b1c70334de4580'}
+  - {seq: 0, role: markers, filename: assets/KR6c0051_000.markers.yaml, hash: 'sha256:fea363839b919a256b1feccd777bdc9a4560cca9bdedc155f1d61dd2e4317bf3'}
+  - {seq: 1, role: markers, filename: assets/KR6c0051_001.markers.yaml, hash: 'sha256:0e2dbb463e484426dd2dd9a86f9e23901e293a579a33a61edc5b8f77d0b43dfb'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 金剛般若經采微科
   type: juan
   level: 1
-hash: sha256:57212917525f8c16fc5635291a9082db515363d1894fb2e17fc8cc2e53511ffe
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:31b99786f53f80fc9d9276c9837518209b5ffcfea0720e090ae1639d0e8c8732
